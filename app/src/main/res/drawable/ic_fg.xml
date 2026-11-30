@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- orejas -->
+    <path android:fillColor="#FFFFFF" android:pathData="M42,41a5,15 0 1,0 10,0a5,15 0 1,0 -10,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M56,41a5,15 0 1,0 10,0a5,15 0 1,0 -10,0" />
+    <!-- cabeza -->
+    <path android:fillColor="#FFFFFF" android:pathData="M39,67a15,15 0 1,0 30,0a15,15 0 1,0 -30,0" />
+    <!-- ojos -->
+    <path android:fillColor="#F26B1D" android:pathData="M47,66a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0" />
+    <path android:fillColor="#F26B1D" android:pathData="M56.6,66a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0" />
+</vector>

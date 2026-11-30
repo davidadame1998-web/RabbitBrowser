@@ -1,0 +1,19 @@
+<resources>
+    <style name="Theme.Rabbit" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FFB68A</item>
+        <item name="colorOnPrimary">#4A1D00</item>
+        <item name="colorPrimaryContainer">#6B2D00</item>
+        <item name="colorOnPrimaryContainer">#FFDBC8</item>
+        <item name="colorSecondary">#E6BEA5</item>
+        <item name="colorOnSecondary">#432B1A</item>
+        <item name="colorSecondaryContainer">#5C412D</item>
+        <item name="colorOnSecondaryContainer">#FFDBC8</item>
+        <item name="colorSurface">#1C1511</item>
+        <item name="android:colorBackground">#1C1511</item>
+        <item name="colorSurfaceContainer">#261D17</item>
+        <item name="colorSurfaceContainerHigh">#312720</item>
+        <item name="colorOnSurface">#EDE0D8</item>
+        <item name="colorOnSurfaceVariant">#D7C2B6</item>
+        <item name="colorOutline">#9F8D82</item>
+    </style>
+</resources>

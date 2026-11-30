@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Rabbit Browser</string>
+    <string name="hint_url">Buscar o escribir dirección</string>
+    <string name="back">Atrás</string>
+    <string name="forward">Adelante</string>
+    <string name="reload">Recargar</string>
+    <string name="home">Inicio</string>
+    <string name="settings">Ajustes</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="use_current">Usar página actual</string>
+    <string name="home_page">Página principal</string>
+    <string name="use_system_colors">Usar colores del sistema (Material You)</string>
+</resources>

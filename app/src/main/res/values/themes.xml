@@ -1,0 +1,20 @@
+<resources>
+    <!-- Naranja minimalista. Material You se activa opcionalmente desde Ajustes. -->
+    <style name="Theme.Rabbit" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#E8590C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFE8D6</item>
+        <item name="colorOnPrimaryContainer">#5C2300</item>
+        <item name="colorSecondary">#8A5A3C</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FFE0CC</item>
+        <item name="colorOnSecondaryContainer">#2E1500</item>
+        <item name="colorSurface">#FFF8F4</item>
+        <item name="android:colorBackground">#FFF8F4</item>
+        <item name="colorSurfaceContainer">#FBEDE4</item>
+        <item name="colorSurfaceContainerHigh">#F6E5DA</item>
+        <item name="colorOnSurface">#231A14</item>
+        <item name="colorOnSurfaceVariant">#5A4A3F</item>
+        <item name="colorOutline">#8D7A6D</item>
+    </style>
+</resources>
